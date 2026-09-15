@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://profile-counter.glitch.me/azrahudaya/count.svg" alt="Profile visits counter">
+  <img src="https://komarev.com/ghpvc/?username=azrahudaya&style=flat-square&color=2563eb" alt="Profile views counter">
 </p>
 
 <table>
